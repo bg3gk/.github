@@ -1,31 +1,24 @@
-<!--
-  This file becomes profile/README.md in the repository bg3gk/.github, where GitHub shows it on
-  the organisation's page. Keep it short: it is a signpost, not documentation.
--->
+![GateKit · Map · Extend · Automate](https://raw.githubusercontent.com/bg3gk/gatekit/main/assets/brand/banner.svg)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bg3gk/gatekit/main/assets/brand/logo-round-256.png" width="160" alt="">
-</p>
+# GateKit for Baldur’s Gate 3
 
-<h3 align="center">Map · Extend · Automate</h3>
+[GateKit](https://github.com/bg3gk/gatekit) is an ecosystem for playing with mods, building them in Rust and researching the game. Each profile has its own saves, settings and mod order.
 
-Tools for developing **Baldur's Gate 3** mods without babysitting the game: it starts by itself
-into a test level, a mod's Lua reloads while it runs, and everything inside it can be read and
-driven from code — by a person, a test, or an AI agent.
+**[Download Alpha 1](https://github.com/bg3gk/gatekit/releases/tag/v0.1.0-alpha.1)** · [Player guide](https://github.com/bg3gk/gatekit#getting-started) · [Build a mod](https://github.com/bg3gk/gatekit/tree/main/sdk) · [Explore the architecture](https://github.com/bg3gk/gatekit/blob/main/design/architecture.md)
 
-| | |
-|---|---|
-| [**gatekit**](https://github.com/bg3gk/gatekit) | the toolkit: the stand, the in-game bridge, the MCP server, the offline tools |
-| [**bg3se**](https://github.com/bg3gk/bg3se) | our fork of [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), which everything here stands on |
-| [**map**](https://github.com/bg3gk/map) | prebuilt maps of the game: its own content, the engine's symbols, our component map |
+## Official GateKit mods
 
-Mods published here are named `mod-*`.
+| Mod | What it does |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/bg3gk/mod-visible-equipment/main/package/banner.webp" width="320" alt="Visible Equipment in the inventory">](https://github.com/bg3gk/mod-visible-equipment) | **[Visible Equipment](https://github.com/bg3gk/mod-visible-equipment)** keeps both weapon sets and shields visible and lets you carry potions and scrolls on your belt. It uses GateKit’s equipment events, profile storage and localization. [Download the mod](https://github.com/bg3gk/mod-visible-equipment/releases/tag/v1.0.0-alpha.1) |
 
-**Experimental.** Everything is in active development and none of it is production-ready.
-Commands, APIs and file formats change without notice.
+## Inside the ecosystem
 
-**How it is built.** Mostly by AI coding agents working under the continuous direction and
-review of [@Gwynerva](https://github.com/Gwynerva), who decides what is built and approves every
-change. Published text is signed so you always know what you are reading.
+- **Manager** installs packages and launches independent profiles on DX11 or Vulkan.
+- **CLI and SDK** build, validate and package native and WebAssembly mods.
+- **Workbench, Tadpole and Candlekeep** connect live observations to documented game behaviour.
 
-Unofficial fan projects, not affiliated with Larian Studios.
+The alpha supports Windows x64 and Steam build 27290467. Keep a backup of your saves.
+Earlier experiments live in the [research archive](https://github.com/bg3gk/gatekit-old).
+
+An independent fan project by [Gwynerva](https://github.com/Gwynerva) and contributors. Unaffiliated with Larian Studios.
